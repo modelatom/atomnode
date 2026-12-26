@@ -12,7 +12,7 @@
 
 ## 快速开始
 
-1. 登录 https://console.modelatom.cn ，在「连接 Agent / 下载」页下载本组的 AtomNode 安装包；
+1. 下载安装包：**[GitHub Releases](https://github.com/modelatom/atomnode/releases)**（推荐，附 SHA-256）或官网「连接 Agent / 下载」页，选择本组的 `AtomNode_g-xxx.exe`；
 2. 双击安装（或用 `--groups g-xxx,g-yyy` 显式指定多组）；
 3. 到「入网配置」页填写 ZeroTier / EasyTier 的 Network ID 与 API Token（注册步骤见 [docs/02-network.md](docs/02-network.md)）；
 4. 约 1 分钟内节点上线，控制台「节点加组」中可见状态。
@@ -22,6 +22,14 @@
 - [安装与多组](docs/01-install.md)
 - [入网方式（ZeroTier / EasyTier 注册与配置）](docs/02-network.md)
 - [常见问题与日志](docs/03-troubleshooting.md)
+
+## 下载与 Release
+
+| 版本 | 说明 | 下载 |
+|---|---|---|
+| v1.6.0 | 多组安装、动态加组、ZT/ET 自动入网与 ZT API 自动批准 | [Releases](https://github.com/modelatom/atomnode/releases) |
+
+> 官网下载中心的 AtomNode 入口后续统一跳转到本仓库 Releases；Release 附 SHA-256 校验值。
 
 ## 状态
 
